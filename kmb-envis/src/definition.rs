@@ -321,7 +321,7 @@ fn prop(
     }
     match name.rfind('[') {
         Some(0) => {
-            name = String::new();
+            name.clear();
             unit = Some(String::new());
         }
         Some(i) => {
