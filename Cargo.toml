@@ -5,7 +5,7 @@ members = ["kmb-store", "kmb-envis", "kmb-sync"]
 [workspace.package]
 version = "1.4.4"
 edition = "2024"
-rust-version = "1.100"
+rust-version = "1.101"
 license = "Apache-2.0"
 
 [workspace.dependencies]
