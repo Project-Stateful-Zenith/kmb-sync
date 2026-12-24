@@ -7,6 +7,12 @@ first released with. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Build
+
+- The minimum Rust version is now 1.101 (was 1.100).
+
 ## [1.4.4] - 2026-11-22
 
 ### `kmb-sync`

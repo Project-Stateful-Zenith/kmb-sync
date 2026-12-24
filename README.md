@@ -23,7 +23,7 @@ Cargo fetches from GitHub.
 
 ## Build
 
-Needs Rust 1.100 or later (`rustup update stable`).
+Needs Rust 1.101 or later (`rustup update stable`).
 
 ```sh
 cargo build --release              # add --features tls for KMB over TLS
